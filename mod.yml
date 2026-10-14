@@ -62,7 +62,7 @@ assets:
 - name: remastered/chara/high/h02ex/00/h02ex00.pmo/-1.DDS
   method: copy
   source:
-  - name: TooHotForDisney.dds
+  - name: TooHotForDisney2.dds
 
 - name: remastered/chara/pc/p02ex/00/p02ex00.pmo/-0.DDS
   method: copy
@@ -77,7 +77,7 @@ assets:
 - name: remastered/ForEventJP/high/h02ex/00/h02ex00.pmo/-1.dds
   method: copy
   source:
-  - name: TooHotForDisney.dds
+  - name: TooHotForDisney2.dds
 
 - name: remastered/ForEventJP/pc/p02ex/00/p02ex00.pmo/-0.DDS
   method: copy
